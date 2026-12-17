@@ -4,7 +4,7 @@
 
 This project demonstrates how to host a static website using **Microsoft Azure Storage Account – Static Website Hosting**.
 
-The website is developed using HTML and CSS and hosted through Azure Blob Storage. The objective of this project is to understand Azure Storage configuration, static website hosting, file management, and cloud-based website deployment.
+The website is developed using HTML and CSS and hosted through Azure Blob Storage. The objective of this project is to gain practical experience with Azure Storage configuration, static website hosting, file management, and cloud-based website deployment.
 
 ## Technologies Used
 
@@ -41,10 +41,12 @@ azure-static-website/
 ## Azure Implementation Steps
 
 ### 1. Create an Azure Storage Account
+
 - Created a Storage Account through the Azure Portal.
 - Configured the required storage settings.
 
 ### 2. Enable Static Website Hosting
+
 - Opened the Storage Account.
 - Navigated to the Static Website configuration.
 - Enabled static website hosting.
@@ -52,10 +54,12 @@ azure-static-website/
 - Configured `404.html` as the error document.
 
 ### 3. Upload Website Files
+
 - Opened the `$web` container.
 - Uploaded the HTML, CSS, and website files.
 
 ### 4. Access the Website
+
 - Retrieved the Primary Endpoint from the Static Website configuration.
 - Opened the endpoint in a browser to verify website accessibility.
 
@@ -72,11 +76,13 @@ Through this project, I gained practical exposure to:
 
 ## Live Website
 
-**Azure Website:** [Add your Azure Static Website URL here]
+**[Visit My Live Azure Website](https://sharathazureweb01.z9.web.core.windows.net/)**
+
+Hosted using Microsoft Azure Storage Static Website Hosting.
 
 ## GitHub Repository
 
-**Source Code:** [Azure Static Website Repository](https://github.com/)
+**[View Source Code on GitHub](https://github.com/sharathimp22-sys/azure-static-website)**
 
 ## Future Enhancements
 
@@ -87,6 +93,14 @@ Through this project, I gained practical exposure to:
 
 ---
 
-**Author:** Sharath Pulakurthy  
+## Author
+
+**Sharath Pulakurthy**
+
+Cloud & Azure Enthusiast
+
+- **Live Website:** https://sharathazureweb01.z9.web.core.windows.net/
+- **GitHub:** https://github.com/sharathimp22-sys
+
 **Project:** Azure Static Website Hosting  
 **Cloud Platform:** Microsoft Azure
