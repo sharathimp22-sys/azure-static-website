@@ -78,6 +78,9 @@ Through this project, I gained practical exposure to:
 
 **[Visit My Live Azure Website](https://sharathazureweb01.z9.web.core.windows.net/)**
 
+<img width="1901" height="966" alt="image" src="https://github.com/user-attachments/assets/483ab264-c6eb-4643-99e7-a9e10c48060d" />
+
+
 Hosted using Microsoft Azure Storage Static Website Hosting.
 
 ## GitHub Repository
